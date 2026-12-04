@@ -8,8 +8,7 @@ lang: swe
 linked_to:
   - saltnld-nl
 mode:
-  - folder: salt
-    name: parallel
+  - name: parallel
   - folder: novels
     name: default
 pos_attributes:

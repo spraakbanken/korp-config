@@ -6,13 +6,13 @@ mode:
   - name: saob
     folder: litteraturbanken
 description:
-  eng: |-
-    <b>E-texts and searchable facsimiles fron the Swedish Literature Bank (litteraturbanken.se)</b><br><br>The corpus contains sentence-scrambled copyrighted e-texts and searchable facsimiles from <a href="https://litteraturbanken.se/">the Swedish
-    Literature Bank</a>, a freely available collection of
-    Swedish literary works, ranging from medieval to contemporary.
   swe: |-
-    <b>E-texter och sökbara faksimiler från Litteraturbanken (litteraturbanken.se)</b><br><br>Korpusen består av meningsomkastade upphovsrättsskyddade e-texter och sökbara faksimiler från <a href="https://litteraturbanken.se/">Litteraturbanken</a>,
-    en fritt tillgänglig samling av svenska skönlitterära texter från medeltiden till nutiden.
+    <b>E-texter och sökbara faksimiler från Litteraturbanken (litteraturbanken.se)</b><br><br><p>Korpusen består av meningsomkastade upphovsrättsskyddade e-texter och sökbara faksimiler från <a href="https://litteraturbanken.se/">Litteraturbanken</a>,
+    en fritt tillgänglig samling av svenska skönlitterära texter från medeltiden till nutiden.</p>
+  eng: |-
+    <b>E-texts and searchable facsimiles fron the Swedish Literature Bank (litteraturbanken.se)</b><br><br><p>The corpus contains sentence-scrambled copyrighted e-texts and searchable facsimiles from <a href="https://litteraturbanken.se/">the Swedish
+    Literature Bank</a>, a freely available collection of
+    Swedish literary works, ranging from medieval to contemporary.</p>
 title:
   swe: 'Litteraturbanken: skyddade verk'
   eng: 'The Swedish Literature Bank: Restricted Works'
@@ -27,6 +27,10 @@ context:
       swe: 1 mening
       eng: 1 sentence
 struct_attributes:
+  - text_swefn: text_swefn
+  - text_lix: text_lix
+  - text_ovix: text_ovix
+  - text_nk: text_nk
   - page_n: page
   - page_url:
       label:
@@ -45,11 +49,14 @@ struct_attributes:
       opts:
         is: '='
         is_not: '!='
-  - text_date: text_date
-  - text_swefn: text_swefn
-  - text_lix: text_lix
-  - text_ovix: text_ovix
-  - text_nk: text_nk
+  - text_date:
+      label:
+        eng: imprint year
+        swe: tryckår
+  - text_mediatype:
+      label:
+        swe: mediatyp
+        eng: media type
 pos_attributes:
   - sense: sense
   - compwf: compwf

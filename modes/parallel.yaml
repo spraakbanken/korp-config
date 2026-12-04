@@ -7,8 +7,6 @@ folders:
     title: ASPAC
   europarl:
     title: Europarl3
-  salt:
-    title: SALT
 default_overview_context: 1 link
 default_reading_context: 1 link
 default_within:

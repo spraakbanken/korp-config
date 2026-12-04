@@ -24,6 +24,8 @@ mode:
   - folder: lag
     name: all_hist
   - name: law
+  - name: svediakorp
+    folder: law
 morphology: saldom|dalinm
 pos_attributes:
   - posset:

@@ -24,6 +24,8 @@ mode:
     name: all_hist
   - folder: lag1700
     name: law
+  - name: svediakorp
+    folder: law
 morphology: swedbergm|dalinm
 pos_attributes:
   - lemma: lemma

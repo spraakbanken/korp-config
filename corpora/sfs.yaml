@@ -4,6 +4,8 @@ lang: swe
 mode:
   - name: default
     folder: governmental.rd
+  - name: svediakorp
+    folder: law
 description:
   swe: Svensk författningssamling 1880-01-01 – 2023-12-15
   eng: Swedish Code of Statutes 1880-01-01 – 2023-12-15
@@ -111,12 +113,12 @@ struct_attributes:
       label: rm
   - text_status:
       label: status
-  - text_källa:
+  - text_kalla:
       label:
         eng: source
         swe: källa
       type: url
-  - text_ändringsregister:
+  - text_andringsregister:
       label:
         eng: register of changes
         swe: ändringsregister

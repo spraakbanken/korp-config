@@ -5,16 +5,16 @@ mode:
   - name: default
     folder: magazines
 description:
-  swe: |-
-    <b>Texter från GU Journalen</b><br><br><p>GU Journalen är Göteborgs universitets tidning för anställda och studenter. Den fungerar som en intern
-    publikation som rapporterar om nyheter, forskning och händelser inom universitetet.</p>
-    <p>Utöver artiklar från GU Journalen innehåller korpusen även nyhetsbrev från 1995-1997 som är en föregångare till GU
-    Journalen.</p>
   eng: |-
     <b>Texts from GU Journalen</b><br><br><p>GU Journalen is the University of Gothenburg's newspaper for employees and students. It serves as an internal
     publication that reports on news, research, and events within the university.</p>
     <p>In addition to articles from GU Journalen, the corpus also includes newsletters from 1995-1997, which are a
     predecessor to GU Journalen.</p>
+  swe: |-
+    <b>Texter från GU Journalen</b><br><br><p>GU Journalen är Göteborgs universitets tidning för anställda och studenter. Den fungerar som en intern
+    publikation som rapporterar om nyheter, forskning och händelser inom universitetet.</p>
+    <p>Utöver artiklar från GU Journalen innehåller korpusen även nyhetsbrev från 1995-1997 som är en föregångare till GU
+    Journalen.</p>
 title:
   swe: GU Journalen
   eng: GU-Journal
@@ -32,7 +32,6 @@ context:
       eng: 1 sentence
 struct_attributes:
   - text_doc_type:
-      type: set
       label:
         swe: dokumenttyp
         eng: document type
@@ -41,7 +40,6 @@ struct_attributes:
         is: '='
         is_not: '!='
   - text_year:
-      type: set
       label:
         swe: år
         eng: year
@@ -50,7 +48,6 @@ struct_attributes:
         is: '='
         is_not: '!='
   - text_issue:
-      type: set
       label:
         swe: nummer
         eng: issue
